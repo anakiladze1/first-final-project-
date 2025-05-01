@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="crossBrowser" thread-count="2" parallel="tests">
+
+
+    <test name="chromeTest">
+        <parameter name="browser" value="Chrome"/>
+        <classes>
+            <class name="CoreFunctionalityTests">
+            </class>
+            <class name="UIResponsivenessTests">
+<!--                ამას აქედან რომ ვუშვებ მიფეილებს.მაგრამ კლასიდან ჩვეულებრივ ეშვება-->
+
+            </class>
+
+        </classes>
+    </test>
+</suite>
