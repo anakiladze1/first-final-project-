@@ -61,6 +61,7 @@ public UIResponsivenessTestsStep openPageWithSize(String browserSize) {
                 if (expectedX != actualX) {
                     throw new AssertionError(FOOTERVERTICALLY);
                 }
+                        assertEquals(actualX, expectedX, FOOTERHORIZONTALLY);
             }
             return this;
 
@@ -88,21 +89,21 @@ public UIResponsivenessTestsStep openPageWithSize(String browserSize) {
     }
 
     public UIResponsivenessTestsStep twoOfferINARow() {
-    UIResponsivenessTestsPage.grid.getAttribute("class").contains("grid-cols-2");
+    assertTrue(UIResponsivenessTestsPage.grid.getAttribute("class").contains("grid-cols-2"));
 
 
         return this;
     }
     public UIResponsivenessTestsStep oneOfferINARow() {
     sleep(5000);
-        UIResponsivenessTestsPage.grid.getAttribute("class").contains("grid-cols-1");
+        assertTrue (UIResponsivenessTestsPage.grid.getAttribute("class").contains("grid-cols-1"));
 
 
         return this;
     }
 
     public UIResponsivenessTestsStep threeOfferINARow() {
-        UIResponsivenessTestsPage.grid.getAttribute("class").contains("grid-cols-3");
+            assertTrue  (UIResponsivenessTestsPage.grid.getAttribute("class").contains("grid-cols-3"));
 
 
     return this;
