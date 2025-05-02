@@ -11,7 +11,7 @@ public class base {
 
         if (browser.equalsIgnoreCase("chrome")) {
             WebDriverManager.chromedriver().setup();
-            browser = "chrome";
+            Configuration.browser = "chrome";
             Configuration.timeout = 50000;
         }
     }
