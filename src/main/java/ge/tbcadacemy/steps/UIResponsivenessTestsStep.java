@@ -34,9 +34,11 @@ public UIResponsivenessTestsStep openPageWithSize(String browserSize) {
 
         for (SelenideElement link :UIResponsivenessTestsPage.footer) {
             int actualY = link.getLocation().getY();
-            if (expectedY != actualY) {
-                throw new AssertionError(FOOTERHORIZONTALLY);
-            }
+           
+//            if (expectedY != actualY) {
+//                throw new AssertionError(FOOTERHORIZONTALLY);
+//            }
+            assertEquals(actualY, expectedY, FOOTERHORIZONTALLY);
         }
     return this;
     }
